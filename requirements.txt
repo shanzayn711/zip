@@ -1,0 +1,15 @@
+# System requirements and quick guide
+# - Node.js >= 18.x (https://nodejs.org/)
+# - npm (bundled with Node)
+# Usage:
+#   Double-click run.bat (Windows). It will install dependencies and start the dev server.
+#
+# Note: Actual package list is managed in package.json (npm will read that).
+Node
+Npm
+# Key runtime deps (for reference):
+firebase
+@google/genai
+react
+react-dom
+tailwindcss
